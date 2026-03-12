@@ -1,0 +1,18 @@
+import React from 'react'
+
+const Select = ({}) => {
+    return (
+<div class="dropdown">
+  <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+    Dropdown button
+  </button>
+  <ul class="dropdown-menu">
+    <li><a class="dropdown-item" href="#">Tralalero</a></li>
+    <li><a class="dropdown-item" href="#">TunTunSahur</a></li>
+    <li><a class="dropdown-item" href="#">Cierro a las 7</a></li>
+  </ul>
+</div>
+    )
+}
+
+export default Select
